@@ -1,15 +1,5 @@
 [
   {
-    "account": "ekissdtuzzorzes@outlook.com",
-    "start_points": "N/A",
-    "end_points": "N/A",
-    "gained": 0,
-    "streak": "0",
-    "status": "Thành công",
-    "timestamp": "02/11/2026 07:57:33",
-    "date": "02/11/2026"
-  },
-  {
     "account": "nyeinealcosbuho@outlook.com",
     "start_points": "N/A",
     "end_points": "N/A",
@@ -1998,5 +1988,15 @@
     "status": "Thành công",
     "timestamp": "06/12/2026 10:18:38",
     "date": "06/12/2026"
+  },
+  {
+    "account": "kanoyesprayut@outlook.com",
+    "start_points": "N/A",
+    "end_points": "N/A",
+    "gained": 0,
+    "streak": "0",
+    "status": "Thành công",
+    "timestamp": "07/12/2026 06:59:33",
+    "date": "07/12/2026"
   }
 ]
